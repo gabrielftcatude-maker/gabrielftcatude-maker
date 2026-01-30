@@ -1,10 +1,11 @@
 ## Bem-vindo(a) ao perfil do Dev em gabrielftcatude-maker 😁
 
- <div>
-   <a href="https://github.com/gabrielftcatude-maker">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabrielftcatude-maker&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielftcatude-maker&layout=compact&langs_count=6&theme=dark"/>
-</div>
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabrielftcatude-maker&show_icons=true&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielftcatude-maker&layout=compact&theme=tokyonight"/>
+</p>
+
+
 <div style="display: inline_block"><br>
   <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
