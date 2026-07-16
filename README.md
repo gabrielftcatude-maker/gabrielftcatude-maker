@@ -10,7 +10,7 @@
 
 * 📚 Estudando **Desenvolvimento Web e Gestão em T.I**
 * 💻 Tecnologias iniciais: **HTML, CSS, JavaScript e Python**
-* 🎯 Interesse em **programação, tecnologia, mercado financeiro e fotografia**
+* 🎯 Interesse em **programação, tecnologia, design UI/UX, design brand, product design e fotografia**
 * 🧠 Aprendizado constante, passo a passo.
 
 ---
